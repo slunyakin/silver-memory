@@ -1,3 +1,9 @@
+# Silver Memory — local secrets (never commit)
+cypher/seed_profile.cypher
+.env
+.env.*
+!.env.example
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

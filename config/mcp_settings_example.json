@@ -1,0 +1,23 @@
+{
+  "_comment": "Add the neo4j-memory block into your ~/.claude/settings.json to enable shared memory across all Claude Code sessions.",
+
+  "mcpServers": {
+    "neo4j-memory": {
+      "command": "npx",
+      "args": ["-y", "@neo4j/mcp-neo4j-memory"],
+      "env": {
+        "NEO4J_URI": "neo4j+s://<your-instance-id>.databases.neo4j.io",
+        "NEO4J_USERNAME": "neo4j",
+        "NEO4J_PASSWORD": "<your-aura-password>"
+      }
+    }
+  },
+
+  "_notes": {
+    "where_to_place": "~/.claude/settings.json (global) — applies to every Claude Code session on this machine",
+    "aura_uri_format": "neo4j+s://<instance-id>.databases.neo4j.io  — copy from the AuraDB credentials file",
+    "credentials_security": "Store credentials in a secrets manager or env file; do not commit them to git",
+    "verify": "After adding, run /mcp in any Claude Code session to confirm neo4j-memory is listed as active",
+    "transport": "STDIO — npx spawns a new MCP server process per session, connected to AuraDB over TLS"
+  }
+}
