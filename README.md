@@ -20,6 +20,19 @@ A Neo4j knowledge graph stores your memory. The official Neo4j MCP server expose
 
 ---
 
+## Why Neo4j over Marketplace Alternatives
+
+| Option | Setup | Cost | Cross-device | Graph? | Notes |
+|--------|-------|------|-------------|--------|-------|
+| **Neo4j AuraDB** *(this project)* | ~30 min | Free tier | Yes | Native | Full control, richest relational model |
+| `@modelcontextprotocol/server-memory` | Zero | Free | No (local SQLite) | Yes | Great for single-machine; no cloud sync |
+| Mem0 free tier | 5 min | Free (10K/mo) | Yes | Pro only | Fastest start; flat storage on free tier |
+| OpenMemory MCP (Mem0 local) | ~15 min | Free | No | No | Privacy-first, Docker-based |
+
+**Neo4j was chosen** for full ownership of the data and schema, native graph relationships (not just vector similarity), and no vendor dependency on a third-party memory service.
+
+---
+
 ## Architecture
 
 ```
